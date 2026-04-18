@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Marocsie Delivery",
+    "slug": "marocsie-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/logo2.jpeg",
+    "splash": {
+      "image": "./src/logo2.jpeg",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B5C28"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.marocsie.delivery"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#1B5C28"
+      },
+      "package": "com.marocsie.delivery"
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "66962c69-180e-49a6-9d08-7bdf6a37f55f"
+      }
+    }
+  }
+}
